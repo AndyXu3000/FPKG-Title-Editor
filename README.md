@@ -3,7 +3,7 @@
 Reuse the codes from phantomptr/ps5upload, separate the PS5 fpkg game title rename feature into a tiny program. All thanks to @phantomptr and AI.
 
 Changes the game names (one per language) and the default language inside a PS5/PS4 fake package. GPL-3.0-or-later (see LICENSE), made from
-PS5Upload 13.1.53. The other crates are unmodified copies, except `pkg_name.rs` and its tests
+PS5Upload. The other crates are unmodified copies, except `pkg_name.rs` and its tests
 (December 2026): `plan_changes` and what it needs were added, to change the default language.
 
 - `engine/crates/ps5upload-fpkg/src/pkg_name.rs`: the rename function, with the default language added
